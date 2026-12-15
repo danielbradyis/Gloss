@@ -1,0 +1,43 @@
+# Gloss 1.0.0 (Oscail Institute)
+
+**Free, offline, open-source PDF reader, note-taker, and redactor by Oscail Institute. No sign-in, no account, no adverts, no subscriptions, and no installation required. Your PDFs never leave your computer.**
+
+## Features
+
+- **Multi-document note-taking and export:** Highlight, underline, strikethrough, sticky notes, text boxes, shapes (with rotation and flip), freehand draw, and figure clipping. Export all notes and clips from a single PDF or across multiple open documents at once, grouped by document or automatically by section (Introduction, Methods, Results, Discussion), to Word (`.docx`), Markdown (`.md`), Spreadsheet (`.csv`), or Plain text (`.txt`).
+- **Save project packs:** Bundle all open annotated PDFs together with your exported notes into a new folder or one `.zip` file (with optional compression for emailing).
+- **True permanent redaction:** Permanently strips the underlying text and image pixels from the PDF (never just a black box drawn on top), verified with automated redaction and adversarial PDF security tests offline.
+- **Built-in offline OCR (scanned PDFs):** Automatically recognises text on scanned pages on your computer so you can select, highlight, search, and copy from scans with zero cloud uploads.
+- **Reduce file size:** Compresses images and removes unused data to shrink large PDFs and theses for email or submission.
+- **Remove hidden information:** Inspects and strips hidden metadata, author details, and leftover document data before sharing.
+- **Password protection and recovery key:** Encrypts PDFs with a password (including a built-in random passphrase generator) and a one-time recovery key.
+- **Merge annotations into page:** Flattens floating notes, highlights, and drawings permanently into the page so they cannot be moved or altered.
+- **Watermarks:** Add text watermarks (Confidential, Draft, Do not copy, or custom text) with adjustable size, angle, and opacity.
+- **PDF/A archive copies:** Save long-term PDF/A archive copies for theses and permanent records.
+- **Compare two versions side by side:** Highlights text additions, removals, and changes between two versions of a PDF with synchronised scrolling.
+- **Sign PDFs:** Add handwritten signatures (with optional name, timestamp, and location) or cryptographic digital certificate signatures (`.p12`/`.pfx`).
+- **Finalise in one pass:** Combine multiple Finalise steps (such as redact, remove hidden info, merge into page, watermark, and reduce file size) into one saved file in a single click.
+- **Page management:** Reorder, rotate, delete pages with the Delete key, extract selected pages, insert blank pages, or insert pages from another PDF.
+- **Reading and privacy:** Horizontal tabs, two pages or two PDFs side by side, Day/Night mode with page inversion, pinch-to-zoom, Anonymous mode (leaves your name off annotations), and 38 interface languages (plus UK/US English toggle).
+
+## Download Gloss 1.0.0
+
+Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/latest) to download:
+
+- **Windows (portable, no install):** `Gloss-1.0.0-Windows-Portable.zip`
+  Unzip to any folder and double-click `Gloss.exe`.
+- **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.0-Mac-and-Web.html`
+  Double-click to open in Safari, Chrome, Edge, or Firefox. Works completely offline after download.
+- **Guide:** [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS instructions).
+- **Checksums:** [`Gloss-1.0.0-SHA256SUMS.txt`](Gloss-1.0.0-SHA256SUMS.txt)
+
+## Help translate Gloss (Contributors recognised)
+
+All contributors whose translations or verifications are included are recognised on the Oscail Institute Contributors list (which you can cite on your CV or resume). You do not need to finish the whole form: even verifying or translating a few strings helps.
+
+Browse [`User-Contributions/`](User-Contributions) to download the fillable PDF form for your language (or the blank universal form for a new language), or visit [oscail.app/support.html](https://oscail.app/support.html).
+
+## Privacy and licence
+
+- 100% offline by default: no telemetry, no analytics, no automatic network requests.
+- Open-source under the MIT License ([`LICENSE.txt`](LICENSE.txt)). Third-party library licences and Rust crate notices are included in [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt) and [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
