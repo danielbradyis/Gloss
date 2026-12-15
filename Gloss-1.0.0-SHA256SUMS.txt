@@ -2,4 +2,5 @@
 2267a6b86c13af46fa45c18b0fcc89fee5b06fb1f60686f1756a577efd0e6e23  Gloss-1.0.0-Mac-and-Web.html
 0d4e75b674b72df808d6052442f5b1c9b05450ac819b39dfb4ca904b86aa78ee  Gloss.exe
 a01012d8c9304eeddd6c851c99b321262b5b44f81d4caab88843c9c8ca23afc6  READ_ME_FIRST.pdf
+  Gloss-1.0.0-User-Guide.pdf
 4e0d5652ca3cef04afc2c4977df403367b7ba4b450d46ba3a44392770fc62691  How-to-make-Gloss-your-default-PDF-reader.pdf

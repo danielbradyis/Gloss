@@ -31,8 +31,17 @@ Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/la
   Unzip to any folder and double-click `Gloss.exe`.
 - **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.0-Mac-and-Web.html`
   Double-click to open in Safari, Chrome, Edge, or Firefox. Works completely offline after download.
-- **Guides:** [`READ_ME_FIRST.pdf`](READ_ME_FIRST.pdf) (first-time Windows walkthrough) and [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS default reader instructions).
+- **Guides:**
+  - [`READ_ME_FIRST.pdf`](READ_ME_FIRST.pdf) (first-time Windows walkthrough & portable guide)
+  - [`Gloss-1.0.0-User-Guide.pdf`](Gloss-1.0.0-User-Guide.pdf) (visual how-to guide with screenshots for every feature)
+  - [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS default reader instructions)
 - **Checksums:** [`Gloss-1.0.0-SHA256SUMS.txt`](Gloss-1.0.0-SHA256SUMS.txt)
+
+## Running Gloss anywhere (no install, portable & USB pen drive)
+
+- **Portable, no installer, pen-drive ready:** Gloss has no installer and runs directly off your PC or a USB flash drive / pen drive without administrator rights. That makes it ideal to carry with you on a pen drive and perfect for work, lab, or university computers where IT blocks software installation.
+- **Portable vs Desktop:** Keeping `portable.txt` beside `Gloss.exe` stores Gloss's settings in a `Gloss data` folder right next to it (perfect for a USB stick). If you copy `Gloss.exe` on its own to your Desktop, it still runs with no install and stores settings in your normal Windows user folder.
+- **Your PDFs stay where you put them:** Your PDFs always save wherever you choose, never inside `Gloss data`.
 
 ## Opening Gloss on Windows (first time only)
 
