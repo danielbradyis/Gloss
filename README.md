@@ -1,6 +1,9 @@
 # Gloss 1.0.0 (Oscail Institute)
 
-**Free, offline, open-source PDF reader, note-taker, and redactor by Oscail Institute. No sign-in, no account, no adverts, no subscriptions, and no installation required. Your PDFs never leave your computer.**
+**Free, offline, open-source PDF reader, note-taker, and redactor. One of the very first releases from the brand-new, independent Oscail Institute. No installer, no sign-in, no account, no adverts, and no subscriptions.**
+
+- **No install, USB-ready:** Runs directly off your PC or a USB flash drive with no administrator rights needed, making it ideal for work, lab, or university computers that block software installation.
+- **Zero data collection (the Oscail Institute mission):** We collect no data on you and retain no data, so there are no GDPR tracking or personal-data issues to worry about. Your PDFs never leave your computer. Collecting and selling user data is the exact opposite of the Oscail Institute mission and of every program we build.
 
 ## Features
 
@@ -33,7 +36,7 @@ Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/la
 
 ## Opening Gloss on Windows (first time only)
 
-Because Gloss 1.0.0 is a brand-new independent open-source release, Oscail Institute has not yet paid for a commercial Microsoft Windows code-signing certificate. The very first time you open `Gloss.exe`, Windows Defender SmartScreen may show a blue **"Windows protected your PC"** screen.
+Because both **Oscail Institute** and **Gloss 1.0.0** are brand new and independent, we have not yet paid for a commercial Microsoft Windows code-signing certificate. The very first time you open `Gloss.exe`, Windows Defender SmartScreen may show a blue **"Windows protected your PC"** screen.
 
 **This warning only happens once.** After you click **More info** and **Run anyway**, Windows remembers your choice and Gloss opens straight away every time after that.
 
