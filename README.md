@@ -28,8 +28,20 @@ Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/la
   Unzip to any folder and double-click `Gloss.exe`.
 - **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.0-Mac-and-Web.html`
   Double-click to open in Safari, Chrome, Edge, or Firefox. Works completely offline after download.
-- **Guide:** [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS instructions).
+- **Guides:** [`READ_ME_FIRST.pdf`](READ_ME_FIRST.pdf) (first-time Windows walkthrough) and [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS default reader instructions).
 - **Checksums:** [`Gloss-1.0.0-SHA256SUMS.txt`](Gloss-1.0.0-SHA256SUMS.txt)
+
+## Opening Gloss on Windows (first time only)
+
+Because Gloss 1.0.0 is a brand-new independent open-source release, Oscail Institute has not yet paid for a commercial Microsoft Windows code-signing certificate. The very first time you open `Gloss.exe`, Windows Defender SmartScreen may show a blue **"Windows protected your PC"** screen.
+
+**This warning only happens once.** After you click **More info** and **Run anyway**, Windows remembers your choice and Gloss opens straight away every time after that.
+
+![Windows SmartScreen 2-step walkthrough: click More info, then click Run anyway](images/windows-smartscreen-walkthrough.png)
+
+> **Help remove this warning in the next update:** Commercial Windows code-signing certificates cost several hundred euros per year. Once that fee is covered, the next update will be signed and this prompt will disappear for everyone. If Gloss saves you time, you can chip in at [oscail.app/support.html](https://oscail.app/support.html) or [ko-fi.com/oscailoffice](https://ko-fi.com/oscailoffice).
+
+To make Gloss your default PDF reader on Windows or macOS, open [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (also included inside the Windows zip).
 
 ## Help translate Gloss (Contributors recognised)
 
