@@ -1,6 +1,6 @@
-﻿d7eec764c0983e1f9dcbea368775303e4485109f07bbff1a26756670f52c47fa  Gloss-1.0.0-Windows-Portable.zip
+﻿eba7dcd2b9f21764fda68c09ce463ad1b8ec07d9547035720b9b1377dc399cb8  Gloss-1.0.0-Windows-Portable.zip
 2267a6b86c13af46fa45c18b0fcc89fee5b06fb1f60686f1756a577efd0e6e23  Gloss-1.0.0-Mac-and-Web.html
 0d4e75b674b72df808d6052442f5b1c9b05450ac819b39dfb4ca904b86aa78ee  Gloss.exe
 a01012d8c9304eeddd6c851c99b321262b5b44f81d4caab88843c9c8ca23afc6  READ_ME_FIRST.pdf
-6535c69b638e91cf8b50da89229dd31fa5c9d3fd87481012f3a26f2f31b62830  Gloss-1.0.0-User-Guide.pdf
+59adb2c0213fa276e32071cc60129572b32803f0eb2933ddcef520214e631906  Gloss-1.0.0-User-Guide.pdf
 4e0d5652ca3cef04afc2c4977df403367b7ba4b450d46ba3a44392770fc62691  How-to-make-Gloss-your-default-PDF-reader.pdf
