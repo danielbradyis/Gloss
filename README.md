@@ -51,7 +51,7 @@ Because both **Oscail Institute** and **Gloss 1.0.0** are brand new and independ
 
 ![Windows SmartScreen 2-step walkthrough: click More info, then click Run anyway](images/windows-smartscreen-walkthrough.png)
 
-> **Help remove this warning in the next update:** Commercial Windows code-signing certificates cost several hundred euros per year. Once that fee is covered, the next update will be signed and this prompt will disappear for everyone. If Gloss saves you time, you can chip in at [oscail.app/support.html](https://oscail.app/support.html) or [ko-fi.com/oscailoffice](https://ko-fi.com/oscailoffice).
+> **Help remove this warning in the next update:** Commercial Windows code-signing certificates cost several hundred euros per year. Once that fee is covered, the next update will be signed and this prompt will disappear for everyone. If Gloss saves you time, you can chip in at [oscail.app/support.html](https://oscail.app/support.html) or [ko-fi.com/oscailinstitute](https://ko-fi.com/oscailinstitute).
 
 To make Gloss your default PDF reader on Windows or macOS, open [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (also included inside the Windows zip).
 
