@@ -1,4 +1,6 @@
-# Gloss 1.0.0 (Oscail Institute)
+# Gloss 1.0.1 (Oscail Institute)
+
+> **Important update from 1.0.0:** Gloss 1.0.1 fixes redaction edge cases (spaced-out headings, names split across page breaks, link addresses, cropped pages, spaced form answers, and project pack notes). **If you redacted a PDF or shared a project pack with Gloss 1.0.0, re-redact the original in Gloss 1.0.1 and replace the shared copy.** See [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md).
 
 **Free, offline, open-source PDF reader, note-taker, and redactor. One of the very first releases from the brand-new, independent Oscail Institute. No installer, no sign-in, no account, no adverts, and no subscriptions.**
 
@@ -23,19 +25,22 @@
 - **Page management:** Reorder, rotate, delete pages with the Delete key, extract selected pages, insert blank pages, or insert pages from another PDF.
 - **Reading and privacy:** Horizontal tabs, two pages or two PDFs side by side, Day/Night mode with page inversion, pinch-to-zoom, Anonymous mode (leaves your name off annotations), and 38 interface languages (plus UK/US English toggle).
 
-## Download Gloss 1.0.0
+## Download Gloss 1.0.1
 
 Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/latest) to download:
 
-- **Windows (portable, no install):** `Gloss-1.0.0-Windows-Portable.zip`
-  Unzip to any folder and double-click `Gloss.exe`.
-- **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.0-Mac-and-Web.html`
+- **Windows installer (recommended):** `Gloss-1.0.1-Windows-Setup.exe`
+  Installs Gloss with Start Menu shortcut and `.pdf` file association (upgrades 1.0.0 in place).
+- **Windows (portable, no install):** `Gloss-1.0.1-Windows-Portable.zip`
+  Unzip to any folder or USB stick and double-click `Gloss.exe`.
+- **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.1-Mac-and-Web.html`
   Double-click to open in Safari, Chrome, Edge, or Firefox. Works completely offline after download.
-- **Guides:**
+- **Guides & Release Notes:**
+  - [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md) (what was fixed in 1.0.1)
   - [`READ_ME_FIRST.pdf`](READ_ME_FIRST.pdf) (first-time Windows walkthrough & portable guide)
-  - [`Gloss-1.0.0-User-Guide.pdf`](Gloss-1.0.0-User-Guide.pdf) (visual how-to guide with screenshots for every feature)
+  - [`Gloss-1.0.1-User-Guide.pdf`](Gloss-1.0.1-User-Guide.pdf) (visual how-to guide with screenshots for every feature)
   - [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS default reader instructions)
-- **Checksums:** [`Gloss-1.0.0-SHA256SUMS.txt`](Gloss-1.0.0-SHA256SUMS.txt)
+- **Checksums:** [`Gloss-1.0.1-SHA256SUMS.txt`](Gloss-1.0.1-SHA256SUMS.txt)
 
 ## Running Gloss anywhere (no install, portable & USB pen drive)
 
@@ -45,7 +50,7 @@ Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/la
 
 ## Opening Gloss on Windows (first time only)
 
-Because both **Oscail Institute** and **Gloss 1.0.0** are brand new and independent, we have not yet paid for a commercial Microsoft Windows code-signing certificate. The very first time you open `Gloss.exe`, Windows Defender SmartScreen may show a blue **"Windows protected your PC"** screen.
+Because both **Oscail Institute** and **Gloss 1.0.1** are brand new and independent, we have not yet paid for a commercial Microsoft Windows code-signing certificate. The very first time you open `Gloss.exe`, Windows Defender SmartScreen may show a blue **"Windows protected your PC"** screen.
 
 **This warning only happens once.** After you click **More info** and **Run anyway**, Windows remembers your choice and Gloss opens straight away every time after that.
 

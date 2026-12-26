@@ -1,4 +1,4 @@
-# Gloss 1.0.0: Third-Party Licences
+# Gloss 1.0.1: Third-Party Licences
 
 Gloss (part of Oscail Institute) is free and open-source software under the MIT License, Copyright (c) 2026 Daniel Brady (see `LICENSE.txt`).
 
