@@ -1,6 +1,6 @@
 # Gloss 1.0.1 (Oscail Institute)
 
-> **Important update from 1.0.0:** Gloss 1.0.1 fixes redaction edge cases (spaced-out headings, names split across page breaks, link addresses, cropped pages, spaced form answers, and project pack notes). **If you redacted a PDF or shared a project pack with Gloss 1.0.0, re-redact the original in Gloss 1.0.1 and replace the shared copy.** See [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md).
+> **What is new in 1.0.1:** Strengthens permanent redaction across complex edge-case layouts (spaced-out headings, words split across page breaks, link addresses, cropped margins, spaced form answers, and project pack notes). If you used 1.0.0 on documents with those layouts, we recommend updating to 1.0.1. See [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md).
 
 **Free, offline, open-source PDF reader, note-taker, and redactor. One of the very first releases from the brand-new, independent Oscail Institute. No installer, no sign-in, no account, no adverts, and no subscriptions.**
 
