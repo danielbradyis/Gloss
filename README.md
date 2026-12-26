@@ -36,7 +36,7 @@ Go to the [**Releases page**](https://github.com/danielbradyis/Gloss/releases/la
 - **macOS, Linux, and any browser (single offline file):** `Gloss-1.0.1-Mac-and-Web.html`
   Double-click to open in Safari, Chrome, Edge, or Firefox. Works completely offline after download.
 - **Guides & Release Notes:**
-  - [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md) (what was fixed in 1.0.1)
+  - [`Gloss-1.0.1-RELEASE-NOTES.md`](Gloss-1.0.1-RELEASE-NOTES.md) (what is strengthened in 1.0.1)
   - [`READ_ME_FIRST.pdf`](READ_ME_FIRST.pdf) (first-time Windows walkthrough & portable guide)
   - [`Gloss-1.0.1-User-Guide.pdf`](Gloss-1.0.1-User-Guide.pdf) (visual how-to guide with screenshots for every feature)
   - [`How-to-make-Gloss-your-default-PDF-reader.pdf`](How-to-make-Gloss-your-default-PDF-reader.pdf) (Windows and macOS default reader instructions)
